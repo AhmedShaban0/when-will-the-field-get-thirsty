@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+rasterio
+pystac-client
+pyproj
+requests
+matplotlib
+pillow
+joblib
+streamlit
